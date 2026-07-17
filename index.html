@@ -91,6 +91,37 @@
 
   footer{padding:40px 0 60px;text-align:center;color:var(--sub);font-size:14px;}
   footer .contact-links a{margin:0 10px;font-weight:700;text-decoration:none;}
+  footer .contact-links span.disabled{margin:0 10px;font-weight:700;color:var(--sub);cursor:default;}
+  footer .disabled-note{font-size:12px;color:var(--sub);margin-top:10px;}
+
+  .focus-card{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 24px;margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px;
+  }
+  .focus-card div{display:flex;flex-direction:column;gap:2px;}
+  .focus-card .label{font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:var(--sub);font-weight:700;}
+  .focus-card .value{font-size:14px;color:var(--ink);font-weight:600;}
+
+  .question-callout{
+    background:var(--accent-light);border:1px solid var(--line);border-radius:12px;
+    padding:18px 22px;margin-top:20px;
+  }
+  .question-callout .label{font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-dark);font-weight:700;margin-bottom:6px;}
+  .question-callout p{margin:0;font-size:15px;color:var(--ink);}
+
+  .artifact-visual{
+    height:110px;background:var(--accent-light);display:flex;align-items:center;justify-content:center;
+    color:var(--accent-dark);font-size:12px;font-weight:600;text-align:center;padding:0 12px;
+  }
+  .artifact-visual .placeholder-note{font-size:10px;color:var(--sub);display:block;margin-top:4px;font-weight:400;}
+  .code-block{
+    background:#0f1c1a;color:#d7ecdf;border-radius:8px;padding:12px 14px;font-family:'Consolas','Courier New',monospace;
+    font-size:12px;line-height:1.5;overflow-x:auto;margin:10px 0 14px;
+  }
+
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;}
+  .skills-grid h4{font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-dark);margin:0 0 8px;}
+  .skills-grid p{margin:0;font-size:13.5px;color:var(--sub);}
 
   @media (max-width:640px){
     .resume-cols{grid-template-columns:1fr;}
@@ -121,6 +152,13 @@
     <div class="cta-row">
       <a class="cta-primary" href="#work">View projects</a>
       <a class="cta-secondary" href="resume.pdf">Download resume</a>
+    </div>
+    <div class="focus-card">
+      <div><span class="label">Topic</span><span class="value">Patient acquisition equity</span></div>
+      <div><span class="label">Tools</span><span class="value">Python, chi-square, Tableau</span></div>
+      <div><span class="label">Scope</span><span class="value">4 branches, 4,546 records</span></div>
+      <div><span class="label">Level</span><span class="value">Capstone (BUSA695)</span></div>
+      <div><span class="label">School</span><span class="value">Franklin University</span></div>
     </div>
   </div>
 </section>
@@ -154,24 +192,28 @@
     <div class="story-list">
       <div class="story-item">
         <div class="story-num">1</div>
-        <div><h3>The business question</h3><p>Do the practice's four patient-acquisition channels, digital marketing, personal referral, insurance directory, professional referral, and walk-in, reach every patient population equally effectively, or do some channels underserve specific groups?</p></div>
+        <div><h3>The business question</h3><p>The practice relies on five acquisition channels: digital marketing, personal referral, insurance directory, professional referral, and walk-in. Citywide, the mix looks healthy, but averaged numbers can hide channels that quietly underserve specific patient populations. This section frames why that gap matters for a four-branch practice trying to grow responsibly.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">2</div>
-        <div><h3>Data and methodology</h3><p>4,546 new-patient records across four branches (Westerville, Sawmill, Clintonville, Polaris) over one year; chi-square testing of channel performance by patient segment, plus a robustness check on the demographic proxy variable used.</p></div>
+        <div><h3>Data and methodology</h3><p>The dataset covers 4,546 new-patient intake records across four branches (Westerville, Sawmill, Clintonville, Polaris) over one full year. After cleaning and standardizing the channel and demographic fields, I used chi-square testing to compare channel performance by patient segment, then re-ran the test on a confirmed-language subset to check whether a demographic proxy variable was distorting the result.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">3</div>
-        <div><h3>Key findings</h3><p>Which channel-segment combinations show a statistically significant gap, and whether that gap holds once the proxy variable is verified against a confirmed subset.</p></div>
+        <div><h3>Key findings</h3><p>This section will report which channel-segment combinations show a statistically significant gap, and whether that gap survives the proxy-variable robustness check. Findings that only hold before the check gets flagged as unreliable rather than reported as fact.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">4</div>
-        <div><h3>Recommendations</h3><p>Where the practice should adjust outreach or channel investment to close any equity gap in patient acquisition.</p></div>
+        <div><h3>Recommendations</h3><p>Translating the confirmed findings into where the practice should adjust outreach or channel investment, framed as concrete next steps a non-technical stakeholder could act on, not just a statistical result.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">5</div>
-        <div><h3>Reflection</h3><p>What using AI to stress-test my own proxy variable taught me about trusting a finding before publishing it.</p></div>
+        <div><h3>Reflection</h3><p>What using AI as a thinking partner to stress-test my own proxy variable taught me about trusting a finding before publishing it, and how that habit will carry into future analytics work.</p></div>
       </div>
+    </div>
+    <div class="question-callout">
+      <div class="label">Key research question</div>
+      <p>Do the practice's patient-acquisition channels reach every patient population equally effectively, or do specific channels systematically underserve certain demographic groups across its four branches?</p>
     </div>
   </div>
 </section>
@@ -179,22 +221,26 @@
 <section id="work">
   <div class="wrap">
     <h2>Featured projects</h2>
-    <p class="section-sub">Technical and visual artifacts planned for the final portfolio</p>
+    <p class="section-sub">Technical and visual artifacts planned for the final portfolio. Images below are placeholders, to be replaced with final screenshots.</p>
     <div class="artifact-grid">
 
       <div class="artifact-card">
-        <div class="artifact-thumb">Python / Chi-square</div>
+        <div class="artifact-visual">Python / Chi-square<span class="placeholder-note">Placeholder, replace with output screenshot</span></div>
         <div class="artifact-body">
           <h3>Marketing Channel Equity Analysis</h3>
           <div class="tag-row"><span class="tag">Python</span><span class="tag">Chi-square</span></div>
           <p>Statistical test of whether the practice's five acquisition channels reach patient demographic groups
           equally, including a robustness check on the demographic proxy variable using a confirmed-language subset.</p>
+          <div class="code-block">chi2, p, dof, expected = chi2_contingency(
+&nbsp;&nbsp;pd.crosstab(df['channel'], df['segment'])
+)
+print(f"p-value: {p:.4f}")</div>
           <a href="#">View on GitHub &rarr;</a>
         </div>
       </div>
 
       <div class="artifact-card">
-        <div class="artifact-thumb">Tableau Dashboard</div>
+        <div class="artifact-visual">Tableau Dashboard<span class="placeholder-note">Placeholder, replace with dashboard screenshot</span></div>
         <div class="artifact-body">
           <h3>Patient Acquisition Dashboard</h3>
           <div class="tag-row"><span class="tag">Tableau</span><span class="tag">Data viz</span></div>
@@ -224,9 +270,11 @@
           </ul>
         </div>
         <h3>Skills</h3>
-        <div class="skill-pills">
-          <span>Python</span><span>SQL</span><span>Tableau</span><span>Power BI</span>
-          <span>Excel</span><span>Statistics</span><span>R</span><span>Data cleaning</span>
+        <div class="skills-grid">
+          <div><h4>Analysis</h4><p>Statistics, chi-square and hypothesis testing, predictive modeling, data quality checks</p></div>
+          <div><h4>Data</h4><p>Python, SQL, R, data cleaning, joins and aggregation</p></div>
+          <div><h4>Visualization</h4><p>Tableau, Power BI, dashboard design, stakeholder-facing reporting</p></div>
+          <div><h4>Tools</h4><p>Excel, Power Query, version control basics</p></div>
         </div>
       </div>
       <div>
@@ -252,10 +300,11 @@
   <div class="wrap">
     <p>Open to entry-level analyst and BI roles.</p>
     <div class="contact-links">
-      <a href="mailto:yetunde.babalola@example.com">Email</a>
-      <a href="https://linkedin.com/in/">LinkedIn</a>
-      <a href="https://github.com/">GitHub</a>
+      <span class="disabled">Email</span>
+      <span class="disabled">LinkedIn</span>
+      <span class="disabled">GitHub</span>
     </div>
+    <p class="disabled-note">Contact links are disabled while this portfolio is in progress.</p>
   </div>
 </footer>
 
