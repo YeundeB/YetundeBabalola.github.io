@@ -110,9 +110,10 @@
   .question-callout p{margin:0;font-size:15px;color:var(--ink);}
 
   .artifact-visual{
-    height:110px;background:var(--accent-light);display:flex;align-items:center;justify-content:center;
+    height:110px;background:var(--accent-light);display:flex;flex-direction:column;align-items:center;justify-content:center;
     color:var(--accent-dark);font-size:12px;font-weight:600;text-align:center;padding:0 12px;
   }
+  .artifact-visual .visual-label{display:block;}
   .artifact-visual .placeholder-note{font-size:10px;color:var(--sub);display:block;margin-top:4px;font-weight:400;}
   .code-block{
     background:#0f1c1a;color:#d7ecdf;border-radius:8px;padding:12px 14px;font-family:'Consolas','Courier New',monospace;
@@ -225,7 +226,7 @@
     <div class="artifact-grid">
 
       <div class="artifact-card">
-        <div class="artifact-visual">Python / Chi-square<span class="placeholder-note">Placeholder, replace with output screenshot</span></div>
+        <div class="artifact-visual"><span class="visual-label">Python / Chi-square</span><span class="placeholder-note">Placeholder, replace with output screenshot</span></div>
         <div class="artifact-body">
           <h3>Marketing Channel Equity Analysis</h3>
           <div class="tag-row"><span class="tag">Python</span><span class="tag">Chi-square</span></div>
@@ -240,7 +241,7 @@ print(f"p-value: {p:.4f}")</div>
       </div>
 
       <div class="artifact-card">
-        <div class="artifact-visual">Tableau Dashboard<span class="placeholder-note">Placeholder, replace with dashboard screenshot</span></div>
+        <div class="artifact-visual"><span class="visual-label">Tableau Dashboard</span><span class="placeholder-note">Placeholder, replace with dashboard screenshot</span></div>
         <div class="artifact-body">
           <h3>Patient Acquisition Dashboard</h3>
           <div class="tag-row"><span class="tag">Tableau</span><span class="tag">Data viz</span></div>
