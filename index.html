@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yetunde Babalola | Data Analytics Portfolio</title>
+<style>
+  :root{
+    --ink:#1c2a2e;
+    --sub:#5b6b6f;
+    --bg:#fbfaf7;
+    --card:#ffffff;
+    --line:#e5e1d8;
+    --accent:#0f6e56;
+    --accent-light:#e1f5ee;
+    --accent-dark:#085041;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Segoe UI', Helvetica, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.65;
+  }
+  a{color:var(--accent-dark);}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px;}
+
+  header.nav{
+    position:sticky;top:0;background:rgba(251,250,247,0.92);
+    backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10;
+  }
+  .nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;}
+  .nav .brand{font-weight:700;letter-spacing:0.02em;}
+  .nav nav a{margin-left:22px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;}
+  .nav nav a:hover{color:var(--accent-dark);}
+
+  .hero{padding:64px 0 48px;}
+  .hero .eyebrow{color:var(--accent-dark);font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;}
+  .hero h1{font-size:40px;margin:0 0 12px;}
+  .hero p.tagline{font-size:18px;color:var(--sub);max-width:560px;margin:0 0 24px;}
+  .hero .cta-row a{
+    display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;margin-right:12px;
+  }
+  .cta-primary{background:var(--accent);color:#fff;}
+  .cta-secondary{border:1.5px solid var(--line);color:var(--ink);}
+
+  section{padding:48px 0;border-top:1px solid var(--line);}
+  section h2{font-size:24px;margin:0 0 8px;}
+  section p.section-sub{color:var(--sub);margin:0 0 28px;font-size:15px;}
+
+  .about p{max-width:680px;}
+
+  .story-list{display:grid;gap:16px;}
+  .story-item{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;display:flex;gap:16px;align-items:flex-start;
+  }
+  .story-num{
+    flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--accent-light);
+    color:var(--accent-dark);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;
+  }
+  .story-item h3{margin:0 0 4px;font-size:16px;}
+  .story-item p{margin:0;color:var(--sub);font-size:14px;}
+
+  .artifact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+  .artifact-card{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .artifact-thumb{
+    height:110px;background:var(--accent-light);color:var(--accent-dark);
+    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;
+    letter-spacing:0.04em;text-transform:uppercase;
+  }
+  .artifact-body{padding:18px 20px;flex:1;display:flex;flex-direction:column;}
+  .artifact-body h3{margin:0 0 6px;font-size:16px;}
+  .artifact-body p{margin:0 0 14px;color:var(--sub);font-size:14px;flex:1;}
+  .tag-row{margin-bottom:14px;}
+  .tag{display:inline-block;background:var(--accent-light);color:var(--accent-dark);font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;margin:0 6px 6px 0;}
+  .artifact-body a{font-size:13px;font-weight:700;text-decoration:none;}
+  .artifact-body a:hover{text-decoration:underline;}
+
+  .resume-cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+  .resume-cols h3{font-size:14px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-dark);margin:0 0 12px;}
+  .resume-cols .entry{margin-bottom:16px;}
+  .resume-cols .entry .role{font-weight:700;font-size:15px;}
+  .resume-cols .entry .meta{color:var(--sub);font-size:13px;margin-bottom:4px;}
+  .resume-cols .entry ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--sub);}
+  .skill-pills span{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:13px;margin:0 8px 8px 0;background:var(--card);}
+
+  footer{padding:40px 0 60px;text-align:center;color:var(--sub);font-size:14px;}
+  footer .contact-links a{margin:0 10px;font-weight:700;text-decoration:none;}
+
+  @media (max-width:640px){
+    .resume-cols{grid-template-columns:1fr;}
+    .hero h1{font-size:30px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="brand">Yetunde Babalola</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#story">Capstone</a>
+      <a href="#work">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Data Analytics Student</div>
+    <h1>Turning data into decisions.</h1>
+    <p class="tagline">I'm a data analytics student running a capstone project on patient-acquisition equity for a four-branch dental practice, testing whether every marketing channel reaches every patient population fairly.</p>
+    <div class="cta-row">
+      <a class="cta-primary" href="#work">View projects</a>
+      <a class="cta-secondary" href="resume.pdf">Download resume</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="section-sub">150&ndash;200 word introduction</p>
+    <p>
+      I'm a data analytics student completing a capstone project that evaluates whether a four-branch dental
+      practice's new-patient acquisition channels, digital marketing, personal referral, insurance directory,
+      professional referral, and walk-in, reach every patient population equally effectively. Working from a
+      4,546-record intake dataset spanning a full year across the practice's four locations, I've used chi-square
+      testing to compare channel performance across patient segments, then stress-tested those findings by checking
+      whether a demographic proxy variable was distorting the results before trusting them. That back-and-forth,
+      using AI as a thinking partner to challenge my own assumptions, has shaped how I approach data quality: not as
+      a preliminary chore, but as something worth re-examining throughout an analysis. My coursework has centered on
+      turning raw, sometimes messy administrative data into decisions a non-technical stakeholder can act on, using
+      Python, SQL, and dashboarding tools. Over the next several weeks I'm building out this portfolio to document
+      that capstone end to end, from the business question through the methodology to the final recommendation,
+      alongside supporting technical artifacts. I'm looking for an entry-level analyst or BI role where I can keep
+      closing the gap between data and decisions.
+    </p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <h2>Capstone story structure</h2>
+    <p class="section-sub">How the final capstone narrative will be organized</p>
+    <div class="story-list">
+      <div class="story-item">
+        <div class="story-num">1</div>
+        <div><h3>The business question</h3><p>Do the practice's four patient-acquisition channels, digital marketing, personal referral, insurance directory, professional referral, and walk-in, reach every patient population equally effectively, or do some channels underserve specific groups?</p></div>
+      </div>
+      <div class="story-item">
+        <div class="story-num">2</div>
+        <div><h3>Data and methodology</h3><p>4,546 new-patient records across four branches (Westerville, Sawmill, Clintonville, Polaris) over one year; chi-square testing of channel performance by patient segment, plus a robustness check on the demographic proxy variable used.</p></div>
+      </div>
+      <div class="story-item">
+        <div class="story-num">3</div>
+        <div><h3>Key findings</h3><p>Which channel-segment combinations show a statistically significant gap, and whether that gap holds once the proxy variable is verified against a confirmed subset.</p></div>
+      </div>
+      <div class="story-item">
+        <div class="story-num">4</div>
+        <div><h3>Recommendations</h3><p>Where the practice should adjust outreach or channel investment to close any equity gap in patient acquisition.</p></div>
+      </div>
+      <div class="story-item">
+        <div class="story-num">5</div>
+        <div><h3>Reflection</h3><p>What using AI to stress-test my own proxy variable taught me about trusting a finding before publishing it.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Featured projects</h2>
+    <p class="section-sub">Technical and visual artifacts planned for the final portfolio</p>
+    <div class="artifact-grid">
+
+      <div class="artifact-card">
+        <div class="artifact-thumb">Python / Chi-square</div>
+        <div class="artifact-body">
+          <h3>Marketing Channel Equity Analysis</h3>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Chi-square</span></div>
+          <p>Statistical test of whether the practice's five acquisition channels reach patient demographic groups
+          equally, including a robustness check on the demographic proxy variable using a confirmed-language subset.</p>
+          <a href="#">View on GitHub &rarr;</a>
+        </div>
+      </div>
+
+      <div class="artifact-card">
+        <div class="artifact-thumb">Tableau Dashboard</div>
+        <div class="artifact-body">
+          <h3>Patient Acquisition Dashboard</h3>
+          <div class="tag-row"><span class="tag">Tableau</span><span class="tag">Data viz</span></div>
+          <p>Interactive dashboard comparing new-patient volume and channel mix across the practice's four branches,
+          segmented by patient demographics, built for a non-technical stakeholder to explore by location.</p>
+          <a href="#">View on Tableau Public &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap">
+    <h2>Resume</h2>
+    <p class="section-sub">Education, skills, and experience: <a href="resume.pdf">download the full PDF</a></p>
+    <div class="resume-cols">
+      <div>
+        <h3>Education</h3>
+        <div class="entry">
+          <div class="role">B.S. in Data Analytics</div>
+          <div class="meta">Franklin University &middot; Expected 2026</div>
+          <ul>
+            <li>Relevant coursework: Statistics, Data Visualization, Predictive Modeling, Database Management</li>
+            <li>Capstone: Patient-acquisition channel equity analysis for a four-branch dental practice (BUSA695)</li>
+          </ul>
+        </div>
+        <h3>Skills</h3>
+        <div class="skill-pills">
+          <span>Python</span><span>SQL</span><span>Tableau</span><span>Power BI</span>
+          <span>Excel</span><span>Statistics</span><span>R</span><span>Data cleaning</span>
+        </div>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <div class="entry">
+          <div class="role">Retail Operations Associate</div>
+          <div class="meta">2022 &ndash; Present</div>
+          <ul>
+            <li>Tracked inventory and sales trends, surfacing discrepancies to management weekly</li>
+            <li>Built recurring Excel reports later migrated to Power BI</li>
+          </ul>
+        </div>
+        <h3>Certifications</h3>
+        <ul style="font-size:14px;color:var(--sub);padding-left:18px;margin:0;">
+          <li>Google Data Analytics Certificate (in progress)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p>Open to entry-level analyst and BI roles.</p>
+    <div class="contact-links">
+      <a href="mailto:yetunde.babalola@example.com">Email</a>
+      <a href="https://linkedin.com/in/">LinkedIn</a>
+      <a href="https://github.com/">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
