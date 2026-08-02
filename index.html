@@ -38,7 +38,7 @@
   .hero{padding:64px 0 48px;}
   .hero .eyebrow{color:var(--accent-dark);font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;}
   .hero h1{font-size:40px;margin:0 0 12px;}
-  .hero p.tagline{font-size:18px;color:var(--sub);max-width:560px;margin:0 0 24px;}
+  .hero p.tagline{font-size:18px;color:var(--sub);max-width:600px;margin:0 0 24px;}
   .hero .cta-row a{
     display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;margin-right:12px;
   }
@@ -69,10 +69,9 @@
     display:flex;flex-direction:column;
   }
   .artifact-thumb{
-    height:110px;background:var(--accent-light);color:var(--accent-dark);
-    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;
-    letter-spacing:0.04em;text-transform:uppercase;
+    height:150px;background:var(--accent-light);display:flex;align-items:center;justify-content:center;overflow:hidden;
   }
+  .artifact-thumb img{width:100%;height:100%;object-fit:cover;}
   .artifact-body{padding:18px 20px;flex:1;display:flex;flex-direction:column;}
   .artifact-body h3{margin:0 0 6px;font-size:16px;}
   .artifact-body p{margin:0 0 14px;color:var(--sub);font-size:14px;flex:1;}
@@ -91,8 +90,6 @@
 
   footer{padding:40px 0 60px;text-align:center;color:var(--sub);font-size:14px;}
   footer .contact-links a{margin:0 10px;font-weight:700;text-decoration:none;}
-  footer .contact-links span.disabled{margin:0 10px;font-weight:700;color:var(--sub);cursor:default;}
-  footer .disabled-note{font-size:12px;color:var(--sub);margin-top:10px;}
 
   .focus-card{
     background:var(--card);border:1px solid var(--line);border-radius:12px;
@@ -109,12 +106,6 @@
   .question-callout .label{font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-dark);font-weight:700;margin-bottom:6px;}
   .question-callout p{margin:0;font-size:15px;color:var(--ink);}
 
-  .artifact-visual{
-    height:110px;background:var(--accent-light);display:flex;flex-direction:column;align-items:center;justify-content:center;
-    color:var(--accent-dark);font-size:12px;font-weight:600;text-align:center;padding:0 12px;
-  }
-  .artifact-visual .visual-label{display:block;}
-  .artifact-visual .placeholder-note{font-size:10px;color:var(--sub);display:block;margin-top:4px;font-weight:400;}
   .code-block{
     background:#0f1c1a;color:#d7ecdf;border-radius:8px;padding:12px 14px;font-family:'Consolas','Courier New',monospace;
     font-size:12px;line-height:1.5;overflow-x:auto;margin:10px 0 14px;
@@ -147,18 +138,18 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow">Data Analytics Student</div>
+    <div class="eyebrow">Data Analytics &middot; Health Informatics</div>
     <h1>Turning data into decisions.</h1>
-    <p class="tagline">I'm a data analytics student running a capstone project on patient-acquisition equity for a four-branch dental practice, testing whether every marketing channel reaches every patient population fairly.</p>
+    <p class="tagline">I completed a capstone testing whether a four-branch dental practice's marketing channels and insurance-coverage outcomes reach every patient population equally, then stress-tested my own central finding before trusting it.</p>
     <div class="cta-row">
       <a class="cta-primary" href="#work">View projects</a>
       <a class="cta-secondary" href="resume.pdf">Download resume</a>
     </div>
     <div class="focus-card">
-      <div><span class="label">Topic</span><span class="value">Patient acquisition equity</span></div>
-      <div><span class="label">Tools</span><span class="value">Python, chi-square, Tableau</span></div>
+      <div><span class="label">Topic</span><span class="value">Insurance-coverage &amp; channel equity</span></div>
+      <div><span class="label">Tools</span><span class="value">Python, chi-square, logistic regression</span></div>
       <div><span class="label">Scope</span><span class="value">4 branches, 4,546 records</span></div>
-      <div><span class="label">Level</span><span class="value">Capstone (BUSA695)</span></div>
+      <div><span class="label">Level</span><span class="value">Capstone, Health Informatics (BUSA695)</span></div>
       <div><span class="label">School</span><span class="value">Franklin University</span></div>
     </div>
   </div>
@@ -167,54 +158,53 @@
 <section class="about" id="about">
   <div class="wrap">
     <h2>About me</h2>
-    <p class="section-sub">150&ndash;200 word introduction</p>
     <p>
-      I'm a data analytics student completing a capstone project that evaluates whether a four-branch dental
-      practice's new-patient acquisition channels, digital marketing, personal referral, insurance directory,
-      professional referral, and walk-in, reach every patient population equally effectively. Working from a
-      4,546-record intake dataset spanning a full year across the practice's four locations, I've used chi-square
-      testing to compare channel performance across patient segments, then stress-tested those findings by checking
-      whether a demographic proxy variable was distorting the results before trusting them. That back-and-forth,
-      using AI as a thinking partner to challenge my own assumptions, has shaped how I approach data quality: not as
-      a preliminary chore, but as something worth re-examining throughout an analysis. My coursework has centered on
-      turning raw, sometimes messy administrative data into decisions a non-technical stakeholder can act on, using
-      Python, SQL, and dashboarding tools. Over the next several weeks I'm building out this portfolio to document
-      that capstone end to end, from the business question through the methodology to the final recommendation,
-      alongside supporting technical artifacts. I'm looking for an entry-level analyst or BI role where I can keep
-      closing the gap between data and decisions.
+      I'm a health informatics and data analytics professional with a background in molecular biology and clinical
+      research, bringing both wet-bench rigor and computational fluency to healthcare data problems. Before
+      analytics, I validated clinical biomarkers under GLP/GCP guidelines as a Research Associate at Sarepta
+      Therapeutics and ran independent bioinformatics research at Ohio State, so I'm used to documenting evidence
+      carefully before anyone acts on it. That habit carried directly into my capstone: a marketing-channel and
+      insurance-coverage equity analysis for a four-branch dental practice, where I used chi-square testing and
+      logistic regression to test whether every patient population is served equally, then stress-tested the
+      central finding against a confirmed-language subset before reporting it as fact. The result held, and got
+      stronger under scrutiny. I used AI as a thinking partner throughout, not to generate answers, but to
+      challenge my own assumptions and catch places where a convenient finding needed a harder look before it
+      reached a business audience. I'm now looking for an entry-level data analyst or health informatics analyst
+      role where I can apply that same combination of scientific rigor and clear communication to help
+      organizations make evidence-based decisions.
     </p>
   </div>
 </section>
 
 <section id="story">
   <div class="wrap">
-    <h2>Capstone story structure</h2>
-    <p class="section-sub">How the final capstone narrative will be organized</p>
+    <h2>Capstone story</h2>
+    <p class="section-sub">Problem, data journey, solution, and impact, from the finalized analysis</p>
     <div class="story-list">
       <div class="story-item">
         <div class="story-num">1</div>
-        <div><h3>The business question</h3><p>The practice relies on five acquisition channels: digital marketing, personal referral, insurance directory, professional referral, and walk-in. Citywide, the mix looks healthy, but averaged numbers can hide channels that quietly underserve specific patient populations. This section frames why that gap matters for a four-branch practice trying to grow responsibly.</p></div>
+        <div><h3>The problem</h3><p>A four-branch dental practice (Westerville, Sawmill, Clintonville, Polaris) makes marketing and staffing decisions from citywide averages. Averages can hide channels or branches that quietly underserve specific patient populations, so the practice needed to know whether every group is actually being reached, and insured, equally.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">2</div>
-        <div><h3>Data and methodology</h3><p>The dataset covers 4,546 new-patient intake records across four branches (Westerville, Sawmill, Clintonville, Polaris) over one full year. After cleaning and standardizing the channel and demographic fields, I used chi-square testing to compare channel performance by patient segment, then re-ran the test on a confirmed-language subset to check whether a demographic proxy variable was distorting the result.</p></div>
+        <div><h3>The data journey</h3><p>The dataset covers 4,546 new-patient intake records over one year. Patient language was directly recorded for only 22% of patients, so I built a name-origin proxy for likely Spanish-speaking patients to analyze the full sample, then validated it against the confirmed 22% (85% recall, 18% false-positive rate) before trusting it for anything.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">3</div>
-        <div><h3>Key findings</h3><p>This section will report which channel-segment combinations show a statistically significant gap, and whether that gap survives the proxy-variable robustness check. Findings that only hold before the check gets flagged as unreliable rather than reported as fact.</p></div>
+        <div><h3>The solution</h3><p>Three chi-square tests compared channel mix, insurance coverage, and branch concentration by proxy group (all p &lt; .001). An adjusted logistic regression then tested whether the insurance-coverage gap survived controlling for branch, family size, gender, and referral status: it did (adjusted OR = 0.32, 95% CI [0.27, 0.38]). I re-ran the whole analysis on the confirmed-language subset as a final sensitivity check.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">4</div>
-        <div><h3>Recommendations</h3><p>Translating the confirmed findings into where the practice should adjust outreach or channel investment, framed as concrete next steps a non-technical stakeholder could act on, not just a statistical result.</p></div>
+        <div><h3>The impact</h3><p>The confirmed-language check showed the true gap is nearly double the proxy estimate (38.5 points vs. 21.9), so the original finding was conservative, not overstated. I recommended piloting outreach at Westerville, where the evidence is strongest and the sample is largest; adding a self-reported language field at intake, starting at Sawmill, where only 1 of 1,486 patients has a confirmed language on file; and standardizing the referral program enterprise-wide, since referral effectiveness didn't vary meaningfully by branch.</p></div>
       </div>
       <div class="story-item">
         <div class="story-num">5</div>
-        <div><h3>Reflection</h3><p>What using AI as a thinking partner to stress-test my own proxy variable taught me about trusting a finding before publishing it, and how that habit will carry into future analytics work.</p></div>
+        <div><h3>Reflection</h3><p>Using AI as a thinking partner to stress-test my own proxy variable was the most valuable part of this project. It's easy to stop at a statistically significant result and call it done; the sensitivity check could have gone the other way, and building that habit in before presenting to leadership is what I'm carrying into every analysis from here on.</p></div>
       </div>
     </div>
     <div class="question-callout">
       <div class="label">Key research question</div>
-      <p>Do the practice's patient-acquisition channels reach every patient population equally effectively, or do specific channels systematically underserve certain demographic groups across its four branches?</p>
+      <p>Do the practice's marketing and intake channels, and the insurance-coverage outcomes they produce, reach every patient population with equal effectiveness, or do specific channels and branches systematically underserve certain groups?</p>
     </div>
   </div>
 </section>
@@ -222,32 +212,48 @@
 <section id="work">
   <div class="wrap">
     <h2>Featured projects</h2>
-    <p class="section-sub">Technical and visual artifacts planned for the final portfolio. Images below are placeholders, to be replaced with final screenshots.</p>
+    <p class="section-sub">Real output from the finalized capstone analysis, run on the practice's actual intake data.</p>
     <div class="artifact-grid">
 
       <div class="artifact-card">
-        <div class="artifact-visual"><span class="visual-label">Python / Chi-square</span><span class="placeholder-note">Placeholder, replace with output screenshot</span></div>
+        <div class="artifact-thumb"><img src="chart_headline.png" alt="Bar chart showing insurance coverage rate of 84.8% for the lower-likelihood group versus 62.9% for the higher-likelihood group"></div>
         <div class="artifact-body">
-          <h3>Marketing Channel Equity Analysis</h3>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">Chi-square</span></div>
-          <p>Statistical test of whether the practice's five acquisition channels reach patient demographic groups
-          equally, including a robustness check on the demographic proxy variable using a confirmed-language subset.</p>
-          <div class="code-block">chi2, p, dof, expected = chi2_contingency(
-&nbsp;&nbsp;pd.crosstab(df['channel'], df['segment'])
-)
-print(f"p-value: {p:.4f}")</div>
-          <a href="#">View on GitHub &rarr;</a>
+          <h3>Insurance-Coverage Equity Analysis</h3>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Chi-square</span><span class="tag">Logistic Regression</span></div>
+          <p>Chi-square and adjusted logistic regression testing whether insurance coverage differs by a validated
+          patient-language proxy. The adjusted gap (OR = 0.32, 95% CI [0.27, 0.38]) held after controlling for
+          branch, family size, gender, and referral status.</p>
+          <div class="code-block">ct = pd.crosstab(df['HasInsurance'], df['Spanish_Likelihood'])
+chi2, p, dof, exp = stats.chi2_contingency(ct)
+&nbsp;
+logit = sm.Logit(y, X).fit()
+odds_ratio = np.exp(logit.params['Spanish_High'])
+&nbsp;# -&gt; OR = 0.318, 95% CI [0.268, 0.377], p &lt; .001</div>
+          <a href="https://github.com/yeundeb/YetundeBabalola.github.io/blob/main/marketing_equity_analysis.py">View code on GitHub &rarr;</a>
         </div>
       </div>
 
       <div class="artifact-card">
-        <div class="artifact-visual"><span class="visual-label">Tableau Dashboard</span><span class="placeholder-note">Placeholder, replace with dashboard screenshot</span></div>
+        <div class="artifact-thumb"><img src="chart_branch.png" alt="Grouped bar chart comparing insurance coverage rate by branch and proxy language group across Clintonville, Polaris, Sawmill, and Westerville"></div>
         <div class="artifact-body">
-          <h3>Patient Acquisition Dashboard</h3>
-          <div class="tag-row"><span class="tag">Tableau</span><span class="tag">Data viz</span></div>
-          <p>Interactive dashboard comparing new-patient volume and channel mix across the practice's four branches,
-          segmented by patient demographics, built for a non-technical stakeholder to explore by location.</p>
-          <a href="#">View on Tableau Public &rarr;</a>
+          <h3>Branch-Level Findings</h3>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Data Visualization</span></div>
+          <p>The coverage gap is not uniform across branches. Westerville shows the widest gap (23.4 points) on the
+          largest sample, while Polaris shows none, evidence the practice needed at the branch level, not just a
+          single company-wide number.</p>
+          <a href="https://github.com/yeundeb/YetundeBabalola.github.io/blob/main/marketing_equity_analysis.py">View code on GitHub &rarr;</a>
+        </div>
+      </div>
+
+      <div class="artifact-card">
+        <div class="artifact-thumb"><img src="chart_sensitivity.png" alt="Bar chart comparing the estimated proxy-based coverage gap to the confirmed-language coverage gap, showing the confirmed gap is nearly double the estimate"></div>
+        <div class="artifact-body">
+          <h3>Proxy Validation &amp; Sensitivity Check</h3>
+          <div class="tag-row"><span class="tag">Statistics</span><span class="tag">Validation</span></div>
+          <p>Before trusting a proxy variable built from patient names, I checked it against the 22% of patients with
+          a directly confirmed language. The confirmed-data gap came out nearly double the estimate, meaning the
+          proxy had been understating the disparity, not manufacturing it.</p>
+          <a href="https://github.com/yeundeb/YetundeBabalola.github.io/blob/main/marketing_equity_analysis.py">View code on GitHub &rarr;</a>
         </div>
       </div>
 
@@ -263,34 +269,44 @@ print(f"p-value: {p:.4f}")</div>
       <div>
         <h3>Education</h3>
         <div class="entry">
-          <div class="role">B.S. in Data Analytics</div>
-          <div class="meta">Franklin University &middot; Expected 2026</div>
+          <div class="role">M.S., Health Informatics</div>
+          <div class="meta">Franklin University</div>
           <ul>
-            <li>Relevant coursework: Statistics, Data Visualization, Predictive Modeling, Database Management</li>
-            <li>Capstone: Patient-acquisition channel equity analysis for a four-branch dental practice (BUSA695)</li>
+            <li>Capstone: marketing-channel and insurance-coverage equity analysis for a four-branch dental practice</li>
           </ul>
+        </div>
+        <div class="entry">
+          <div class="role">B.S., Molecular Genetics</div>
+          <div class="meta">The Ohio State University</div>
         </div>
         <h3>Skills</h3>
         <div class="skills-grid">
-          <div><h4>Analysis</h4><p>Statistics, chi-square and hypothesis testing, predictive modeling, data quality checks</p></div>
-          <div><h4>Data</h4><p>Python, SQL, R, data cleaning, joins and aggregation</p></div>
-          <div><h4>Visualization</h4><p>Tableau, Power BI, dashboard design, stakeholder-facing reporting</p></div>
-          <div><h4>Tools</h4><p>Excel, Power Query, version control basics</p></div>
+          <div><h4>Analytics</h4><p>Statistics, chi-square &amp; hypothesis testing, logistic regression, data quality validation</p></div>
+          <div><h4>Data &amp; Programming</h4><p>Python, SQL, data cleaning, joins and aggregation</p></div>
+          <div><h4>Visualization</h4><p>Power BI, stakeholder-facing reporting</p></div>
+          <div><h4>Domain Background</h4><p>GLP/GCP biomarker validation, NGS bioinformatics, clinical research</p></div>
         </div>
       </div>
       <div>
         <h3>Experience</h3>
         <div class="entry">
-          <div class="role">Retail Operations Associate</div>
-          <div class="meta">2022 &ndash; Present</div>
+          <div class="role">Research Associate I, Sarepta Therapeutics</div>
+          <div class="meta">Sept 2023 &ndash; July 2024</div>
           <ul>
-            <li>Tracked inventory and sales trends, surfacing discrepancies to management weekly</li>
-            <li>Built recurring Excel reports later migrated to Power BI</li>
+            <li>Validated molecular fit-for-purpose clinical biomarkers under FDA Bioanalytical Method Validation guidance</li>
+            <li>Built a standardized biometric reporting framework that raised patient-report delivery efficiency by 30%</li>
           </ul>
         </div>
-        <h3>Certifications</h3>
+        <div class="entry">
+          <div class="role">Academic Researcher, The Ohio State University</div>
+          <div class="meta">Jan 2021 &ndash; May 2023</div>
+          <ul>
+            <li>Independent bioinformatics and molecular research, from sequencing design through phylogenetic analysis</li>
+          </ul>
+        </div>
+        <h3>Also</h3>
         <ul style="font-size:14px;color:var(--sub);padding-left:18px;margin:0;">
-          <li>Google Data Analytics Certificate (in progress)</li>
+          <li>Ballroom dance instructor, training incoming staff and partnering with the Down Syndrome Association of Central Ohio on inclusive recreation events</li>
         </ul>
       </div>
     </div>
@@ -299,13 +315,11 @@ print(f"p-value: {p:.4f}")</div>
 
 <footer id="contact">
   <div class="wrap">
-    <p>Open to entry-level analyst and BI roles.</p>
+    <p>Open to entry-level data analyst and health informatics analyst roles.</p>
     <div class="contact-links">
-      <span class="disabled">Email</span>
-      <span class="disabled">LinkedIn</span>
-      <span class="disabled">GitHub</span>
+      <a href="mailto:babalola.yetunde24@gmail.com">Email</a>
+      <a href="https://github.com/yeundeb" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <p class="disabled-note">Contact links are disabled while this portfolio is in progress.</p>
   </div>
 </footer>
 
